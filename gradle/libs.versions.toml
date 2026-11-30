@@ -16,7 +16,7 @@ postgres = "42.7.15"
 spotless = "8.12.0"
 springDependencyManagement = "1.1.7"
 springboot = "4.2.0"
-swagger = "7.27.0"
+swagger = "7.28.0"
 testContainers = "1.21.4"
 
 [libraries]
